@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 575 51" width="575" height="51" role="img" aria-label="资料下载 规范文本">
+  <defs>
+    <linearGradient id="e1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0B3F73"/>
+      <stop offset="0.6" stop-color="#197FD9"/>
+      <stop offset="1" stop-color="#1F8CEB"/>
+    </linearGradient>
+  </defs>
+  <rect width="575" height="51" fill="url(#e1)"/>
+  <circle cx="522" cy="6" r="38" fill="#FFFFFF" opacity=".09"/>
+  <circle cx="456" cy="50" r="22" fill="#FFFFFF" opacity=".07"/>
+  <rect x="0" y="0" width="5" height="51" fill="#05B5DE"/>
+  <g font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" fill="#FFFFFF">
+    <text x="24" y="27" font-size="19" font-weight="700" letter-spacing="1">资料下载　规范文本</text>
+    <text x="25" y="42" font-size="10.5" letter-spacing="1.2" opacity=".86">"公约、表格与诊疗规范汇编"</text>
+  </g>
+  <g transform="translate(534,25)">
+    <circle r="15" fill="#FFFFFF" opacity=".2"/>
+    <circle r="15" fill="none" stroke="#FFFFFF" stroke-width="1.8" opacity=".85"/>
+    <path d="M0 -7v10M-4.5 0l4.5 4 4.5-4M-6.5 8h13" fill="none" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" opacity=".92"/>
+  </g>
+</svg>

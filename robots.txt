@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /backend/
+Disallow: /includes/
+
+Sitemap: http://dian.ying/sitemap.xml

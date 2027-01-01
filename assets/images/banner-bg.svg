@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 400" width="1600" height="400" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0F5FA8"/>
+      <stop offset="0.52" stop-color="#1F8CEB"/>
+      <stop offset="1" stop-color="#5BB1F5"/>
+    </linearGradient>
+    <linearGradient id="ray" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.6" stop-color="#DDF1FF" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#DDF1FF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#CFE9FF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#CFE9FF" stop-opacity="0.12"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="400" fill="url(#bg)"/>
+  <rect width="1600" height="400" fill="url(#ray)"/>
+  <!-- 顶部细金线 -->
+  <line x1="0" y1="16" x2="1600" y2="16" stroke="#BFE0FB" stroke-opacity="0.28" stroke-width="1"/>
+  <line x1="0" y1="384" x2="1600" y2="384" stroke="#BFE0FB" stroke-opacity="0.28" stroke-width="1"/>
+  <!-- 远山层叠 -->
+  <path d="M0 340 Q180 270 360 312 T760 300 T1200 318 T1600 292 V400 H0 Z" fill="#0B3568" opacity="0.24"/>
+  <path d="M0 365 Q260 320 520 350 T1080 338 T1600 355 V400 H0 Z" fill="#092A52" opacity="0.22"/>
+  <!-- 云纹 -->
+  <g fill="none" stroke="#CFE9FF" stroke-opacity="0.16" stroke-width="2">
+    <path d="M120 96 q30 -22 60 0 q26 -18 54 0"/>
+    <path d="M1420 80 q30 -22 60 0 q26 -18 54 0"/>
+    <path d="M1180 128 q22 -16 44 0 q20 -14 40 0"/>
+  </g>
+  <!-- 甲秀楼剪影（右侧） -->
+  <g transform="translate(1110,66)" fill="url(#gold)" stroke="#CFE9FF" stroke-opacity="0.32" stroke-width="1.2">
+    <!-- 顶层攒尖顶 -->
+    <path d="M130 18 L160 0 L190 18 Z"/>
+    <path d="M122 22 Q160 12 198 22 L192 28 H128 Z"/>
+    <rect x="138" y="28" width="44" height="28"/>
+    <path d="M128 58 Q160 50 192 58 L186 64 H134 Z"/>
+    <!-- 二层 -->
+    <rect x="124" y="64" width="72" height="34"/>
+    <path d="M110 100 Q160 88 210 100 L202 108 H118 Z"/>
+    <rect x="116" y="108" width="88" height="38"/>
+    <path d="M100 148 Q160 134 220 148 L210 158 H110 Z"/>
+    <!-- 三层 -->
+    <rect x="108" y="158" width="104" height="42"/>
+    <path d="M90 202 Q160 186 230 202 L218 214 H102 Z"/>
+    <!-- 台基 -->
+    <rect x="96" y="214" width="128" height="22"/>
+    <rect x="78" y="236" width="164" height="16"/>
+    <!-- 浮玉桥 -->
+    <path d="M0 252 H320 V266 H0 Z"/>
+    <path d="M0 266 H320 V300 H0 Z" opacity="0.55"/>
+    <path d="M34 252 V300 M94 252 V300 M154 252 V300 M214 252 V300 M274 252 V300" stroke="#CFE9FF" stroke-opacity="0.3" stroke-width="3"/>
+    <!-- 栏杆 -->
+    <path d="M0 244 H320" stroke="#CFE9FF" stroke-opacity="0.35" stroke-width="2"/>
+  </g>
+  <!-- 装饰圆环 -->
+  <circle cx="1470" cy="200" r="150" fill="none" stroke="#CFE9FF" stroke-opacity="0.10" stroke-width="1"/>
+  <circle cx="1470" cy="200" r="120" fill="none" stroke="#CFE9FF" stroke-opacity="0.08" stroke-width="1"/>
+</svg>

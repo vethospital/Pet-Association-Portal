@@ -1,0 +1,217 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 400" width="1600" height="400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="青岩古镇城门与石板街">
+  <defs>
+    <linearGradient id="qy-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#14466E"/>
+      <stop offset=".4" stop-color="#2F79AE"/>
+      <stop offset=".72" stop-color="#8FC0E4"/>
+      <stop offset="1" stop-color="#F7D3A0"/>
+    </linearGradient>
+    <radialGradient id="qy-glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#FFE7BE" stop-opacity=".85"/>
+      <stop offset=".4" stop-color="#FFD08F" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#FFD08F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="qy-hill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5E8FB8" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#3A6E96" stop-opacity=".12"/>
+    </linearGradient>
+    <linearGradient id="qy-wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#B9C0C4"/>
+      <stop offset=".45" stop-color="#8C959B"/>
+      <stop offset="1" stop-color="#5A646B"/>
+    </linearGradient>
+    <linearGradient id="qy-wallDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9AA3A8"/>
+      <stop offset="1" stop-color="#667077"/>
+    </linearGradient>
+    <linearGradient id="qy-roof" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5E6871"/>
+      <stop offset="1" stop-color="#343D45"/>
+    </linearGradient>
+    <linearGradient id="qy-roofWarm" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6B7279"/>
+      <stop offset="1" stop-color="#3C444B"/>
+    </linearGradient>
+    <linearGradient id="qy-street" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8E979C"/>
+      <stop offset="1" stop-color="#525B61"/>
+    </linearGradient>
+    <linearGradient id="qy-door" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFD892"/>
+      <stop offset="1" stop-color="#F0A64B"/>
+    </linearGradient>
+    <g id="qy-tower">
+      <!-- 城台 -->
+      <rect x="690" y="262" width="260" height="86" fill="url(#qy-wall)"/>
+      <g fill="#C6CDD2">
+        <rect x="690" y="254" width="22" height="12"/>
+        <rect x="726" y="254" width="22" height="12"/>
+        <rect x="762" y="254" width="22" height="12"/>
+        <rect x="856" y="254" width="22" height="12"/>
+        <rect x="892" y="254" width="22" height="12"/>
+        <rect x="928" y="254" width="22" height="12"/>
+      </g>
+      <!-- 门洞 -->
+      <path d="M778 348V304c0-22 18-38 42-38s42 16 42 38v44z" fill="url(#qy-door)"/>
+      <path d="M784 348V306c0-19 16-34 36-34s36 15 36 34v42z" fill="#3A2A20"/>
+      <path d="M796 348v-30c0-12 10-22 24-22s24 10 24 22v30z" fill="url(#qy-door)" opacity=".55"/>
+      <g stroke="#8A5A2E" stroke-width="2" opacity=".6">
+        <path d="M820 272v76M800 280v68M840 280v68"/>
+      </g>
+      <!-- 城楼一层 -->
+      <rect x="716" y="196" width="208" height="52" fill="#E9DCC6"/>
+      <g fill="#FFD27A">
+        <rect x="732" y="208" width="14" height="24" rx="1"/>
+        <rect x="762" y="208" width="14" height="24" rx="1"/>
+        <rect x="792" y="208" width="14" height="24" rx="1"/>
+        <rect x="834" y="208" width="14" height="24" rx="1"/>
+        <rect x="864" y="208" width="14" height="24" rx="1"/>
+        <rect x="894" y="208" width="14" height="24" rx="1"/>
+      </g>
+      <g stroke="#8A3A2A" stroke-width="2.4" opacity=".8">
+        <path d="M724 196v52M752 196v52M780 196v52M808 196v52M832 196v52M860 196v52M888 196v52M916 196v52"/>
+      </g>
+      <path d="M684 200c30-6 42-13 50-30h272c8 17 20 24 50 30l-28 9H712z" fill="url(#qy-roof)"/>
+      <path d="M684 200c30-6 42-13 50-30h272c8 17 20 24 50 30" fill="none" stroke="#C8D2DA" stroke-width="1.6" opacity=".7"/>
+      <!-- 城楼二层 -->
+      <rect x="752" y="142" width="136" height="42" fill="#E9DCC6"/>
+      <g fill="#FFD27A">
+        <rect x="768" y="152" width="12" height="20" rx="1"/>
+        <rect x="794" y="152" width="12" height="20" rx="1"/>
+        <rect x="834" y="152" width="12" height="20" rx="1"/>
+        <rect x="860" y="152" width="12" height="20" rx="1"/>
+      </g>
+      <g stroke="#8A3A2A" stroke-width="2.2" opacity=".8">
+        <path d="M760 142v42M786 142v42M812 142v42M838 142v42M864 142v42"/>
+      </g>
+      <path d="M720 146c26-5 36-12 44-27h112c8 15 18 22 44 27l-24 8H744z" fill="url(#qy-roof)"/>
+      <path d="M720 146c26-5 36-12 44-27h112c8 15 18 22 44 27" fill="none" stroke="#C8D2DA" stroke-width="1.5" opacity=".7"/>
+      <!-- 屋顶 -->
+      <path d="M758 119c22-4 32-11 38-25h64c6 14 16 21 38 25l-18 6h-104z" fill="url(#qy-roofWarm)"/>
+      <path d="M760 119c22-4 32-11 38-25h64c6 14 16 21 38 25" fill="none" stroke="#C8D2DA" stroke-width="1.4" opacity=".65"/>
+      <path d="M820 94V80" stroke="#D9E2E9" stroke-width="2" stroke-linecap="round"/>
+      <path d="M820 80l16 5-16 6z" fill="#FFB020"/>
+      <!-- 匾额 -->
+      <rect x="798" y="212" width="44" height="16" rx="2" fill="#4A2A1E"/>
+      <rect x="802" y="215" width="36" height="10" rx="1" fill="none" stroke="#FFD27A" stroke-width="1.4"/>
+      <path d="M808 220h24" stroke="#FFD27A" stroke-width="2" stroke-linecap="round"/>
+      <!-- 灯笼 -->
+      <g>
+        <path d="M700 204v14M940 204v14" stroke="#FFD27A" stroke-width="1.4"/>
+        <ellipse cx="700" cy="224" rx="9" ry="12" fill="#E24A32"/>
+        <ellipse cx="940" cy="224" rx="9" ry="12" fill="#E24A32"/>
+        <ellipse cx="700" cy="224" rx="4" ry="10" fill="#F5A623" opacity=".85"/>
+        <ellipse cx="940" cy="224" rx="4" ry="10" fill="#F5A623" opacity=".85"/>
+        <path d="M700 236v8M940 236v8" stroke="#FFB020" stroke-width="1.6"/>
+      </g>
+    </g>
+  </defs>
+
+  <!-- 天空 -->
+  <rect width="1600" height="400" fill="url(#qy-sky)"/>
+  <circle cx="1160" cy="180" r="230" fill="url(#qy-glow)"/>
+  <g fill="#FFFFFF" opacity=".2">
+    <ellipse cx="300" cy="84" rx="160" ry="16"/>
+    <ellipse cx="470" cy="106" rx="120" ry="12"/>
+    <ellipse cx="1040" cy="76" rx="150" ry="13"/>
+    <ellipse cx="1420" cy="122" rx="120" ry="13"/>
+  </g>
+  <!-- 远山 -->
+  <path d="M0 270c90-34 160-62 252-64 86-2 140 34 224 50 82 16 136-8 216-28 86-22 150-44 240-34 88 10 142 46 226 52 90 6 150-26 234-20 96 8 156 42 208 52v62H0z" fill="url(#qy-hill)"/>
+  <path d="M0 300c110-24 190-44 300-36 100 8 164 34 264 28 100-6 164-38 264-34 98 4 158 38 256 32 102-6 172-36 266-28 84 8 148 32 250 30v48H0z" fill="#3E7298" opacity=".5"/>
+
+  <!-- 两侧古镇屋顶群 -->
+  <g>
+    <!-- 左侧民居 -->
+    <rect x="60" y="282" width="150" height="70" fill="url(#qy-wallDark)"/>
+    <path d="M40 284c28-5 40-12 48-26h104c8 14 20 21 48 26l-26 8H66z" fill="url(#qy-roof)"/>
+    <g fill="#FFD27A" opacity=".9">
+      <rect x="84" y="296" width="14" height="20" rx="1"/>
+      <rect x="122" y="296" width="14" height="20" rx="1"/>
+      <rect x="160" y="296" width="14" height="20" rx="1"/>
+    </g>
+    <rect x="230" y="296" width="130" height="56" fill="url(#qy-wall)"/>
+    <path d="M212 298c24-5 34-11 42-24h90c8 13 18 19 42 24l-22 7H234z" fill="url(#qy-roof)"/>
+    <g fill="#FFD27A" opacity=".85">
+      <rect x="252" y="310" width="12" height="18" rx="1"/>
+      <rect x="286" y="310" width="12" height="18" rx="1"/>
+      <rect x="320" y="310" width="12" height="18" rx="1"/>
+    </g>
+    <!-- 右侧民居 -->
+    <rect x="1310" y="280" width="150" height="72" fill="url(#qy-wallDark)"/>
+    <path d="M1290 282c28-5 40-12 48-26h104c8 14 20 21 48 26l-26 8h-148z" fill="url(#qy-roof)"/>
+    <g fill="#FFD27A" opacity=".9">
+      <rect x="1332" y="296" width="14" height="20" rx="1"/>
+      <rect x="1370" y="296" width="14" height="20" rx="1"/>
+      <rect x="1408" y="296" width="14" height="20" rx="1"/>
+    </g>
+    <rect x="1160" y="300" width="130" height="52" fill="url(#qy-wall)"/>
+    <path d="M1142 302c24-5 34-11 42-24h90c8 13 18 19 42 24l-22 7h-130z" fill="url(#qy-roof)"/>
+    <g fill="#FFD27A" opacity=".85">
+      <rect x="1182" y="314" width="12" height="18" rx="1"/>
+      <rect x="1216" y="314" width="12" height="18" rx="1"/>
+      <rect x="1250" y="314" width="12" height="18" rx="1"/>
+    </g>
+  </g>
+
+  <!-- 城墙 -->
+  <g>
+    <rect x="330" y="300" width="360" height="50" fill="url(#qy-wall)"/>
+    <rect x="950" y="300" width="360" height="50" fill="url(#qy-wall)"/>
+    <!-- 垛口 -->
+    <g fill="#C6CDD2">
+      <rect x="330" y="292" width="24" height="12"/>
+      <rect x="370" y="292" width="24" height="12"/>
+      <rect x="410" y="292" width="24" height="12"/>
+      <rect x="450" y="292" width="24" height="12"/>
+      <rect x="490" y="292" width="24" height="12"/>
+      <rect x="530" y="292" width="24" height="12"/>
+      <rect x="570" y="292" width="24" height="12"/>
+      <rect x="610" y="292" width="24" height="12"/>
+      <rect x="650" y="292" width="24" height="12"/>
+      <rect x="950" y="292" width="24" height="12"/>
+      <rect x="990" y="292" width="24" height="12"/>
+      <rect x="1030" y="292" width="24" height="12"/>
+      <rect x="1070" y="292" width="24" height="12"/>
+      <rect x="1110" y="292" width="24" height="12"/>
+      <rect x="1150" y="292" width="24" height="12"/>
+      <rect x="1190" y="292" width="24" height="12"/>
+      <rect x="1230" y="292" width="24" height="12"/>
+      <rect x="1270" y="292" width="24" height="12"/>
+    </g>
+    <!-- 墙面砖缝 -->
+    <g stroke="#4E575E" stroke-width="1.2" opacity=".35">
+      <path d="M330 318h360M330 334h360M950 318h360M950 334h360"/>
+      <path d="M380 300v50M440 300v50M500 300v50M560 300v50M620 300v50M1000 300v50M1060 300v50M1120 300v50M1180 300v50M1240 300v50"/>
+    </g>
+    <!-- 城墙灯笼 -->
+    <g>
+      <path d="M402 300v12M466 300v12M1020 300v12M1084 300v12M1150 300v12" stroke="#FFD27A" stroke-width="1.3"/>
+      <ellipse cx="402" cy="322" rx="7" ry="10" fill="#E24A32"/>
+      <ellipse cx="466" cy="322" rx="7" ry="10" fill="#E24A32"/>
+      <ellipse cx="1020" cy="322" rx="7" ry="10" fill="#E24A32"/>
+      <ellipse cx="1084" cy="322" rx="7" ry="10" fill="#E24A32"/>
+      <ellipse cx="1150" cy="322" rx="7" ry="10" fill="#E24A32"/>
+    </g>
+  </g>
+
+  <!-- 城楼 -->
+  <use href="#qy-tower"/>
+
+  <!-- 石板街 -->
+  <path d="M0 348h1600v52H0z" fill="url(#qy-street)"/>
+  <path d="M690 348h260l70 52H620z" fill="#A8B0B5" opacity=".55"/>
+  <g stroke="#3E474D" stroke-width="1.4" opacity=".4" fill="none">
+    <path d="M640 360h360M600 374h440M560 388h520"/>
+    <path d="M740 348l-30 52M800 348l-16 52M860 348l10 52M900 348l24 52"/>
+  </g>
+  <!-- 门洞暖光洒地 -->
+  <path d="M778 348h84l54 52H724z" fill="#FFB020" opacity=".16"/>
+  <!-- 飞鸟 -->
+  <g fill="none" stroke="#F3E7D3" stroke-width="2" stroke-linecap="round" opacity=".75">
+    <path d="M560 120c6-6 10-6 15 0 5-6 9-6 15 0"/>
+    <path d="M626 142c5-5 8-5 12 0 4-5 7-5 12 0"/>
+    <path d="M492 152c4-4 7-4 10 0 3-4 6-4 10 0"/>
+  </g>
+  <rect y="330" width="1600" height="70" fill="#1A2228" opacity=".22"/>
+</svg>

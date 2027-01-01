@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 80" width="380" height="80" role="img" aria-label="违规线索 一键反映">
+  <defs>
+    <linearGradient id="c1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B3F73"/>
+      <stop offset="1" stop-color="#197FD9"/>
+    </linearGradient>
+  </defs>
+  <rect width="380" height="80" fill="url(#c1)"/>
+  <circle cx="344" cy="8" r="48" fill="#FFFFFF" opacity=".09"/>
+  <circle cx="292" cy="78" r="30" fill="#FFFFFF" opacity=".07"/>
+  <rect x="0" y="0" width="5" height="80" fill="#FFB020"/>
+  <g font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" fill="#FFFFFF">
+    <text x="24" y="38" font-size="21" font-weight="700" letter-spacing="1">动物诊疗机构信息申报</text>
+    <text x="25" y="61" font-size="12" letter-spacing="1.2" opacity=".86">"动物诊疗机构信息申报平台"</text>
+  </g>
+  <g transform="translate(330,40)">
+    <circle r="18" fill="#FFFFFF" opacity=".2"/>
+    <circle r="18" fill="none" stroke="#FFFFFF" stroke-width="2" opacity=".85"/>
+    <path d="M-7 -7l15 7-6 2.5-2.5 6.5z" fill="#FFFFFF" opacity=".95"/>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 80" width="380" height="80" role="img" aria-label="依法执业 亮证经营">
+  <defs>
+    <linearGradient id="a1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0F5FA8"/>
+      <stop offset="1" stop-color="#1F8CEB"/>
+    </linearGradient>
+  </defs>
+  <rect width="380" height="80" fill="url(#a1)"/>
+  <circle cx="348" cy="6" r="46" fill="#FFFFFF" opacity=".09"/>
+  <circle cx="306" cy="76" r="30" fill="#FFFFFF" opacity=".08"/>
+  <rect x="0" y="0" width="5" height="80" fill="#05B5DE"/>
+  <g font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" fill="#FFFFFF">
+    <text x="24" y="38" font-size="21" font-weight="700" letter-spacing="1">执业兽医资格考试报考</text>
+    <text x="25" y="61" font-size="12" letter-spacing="1.2" opacity=".86">"全国执业兽医资格考试报考平台"</text>
+  </g>
+  <g transform="translate(330,40)">
+    <rect x="-14" y="-18" width="28" height="36" rx="3.5" fill="#FFFFFF" opacity=".2"/>
+    <rect x="-14" y="-18" width="28" height="36" rx="3.5" fill="none" stroke="#FFFFFF" stroke-width="2" opacity=".85"/>
+    <path d="M-7 -5h14M-7 2h14M-7 9h8" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity=".9"/>
+  </g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 100" width="1200" height="100" role="img" aria-label="规范宠物诊疗秩序 守护宠物健康与消费者权益">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0F5FA8"/>
+      <stop offset="0.55" stop-color="#1F8CEB"/>
+      <stop offset="1" stop-color="#5BB1F5"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="100" fill="url(#g1)"/>
+  <circle cx="1085" cy="10" r="98" fill="url(#g2)"/>
+  <circle cx="940" cy="100" r="72" fill="#FFFFFF" opacity=".07"/>
+  <circle cx="120" cy="4" r="58" fill="#FFFFFF" opacity=".06"/>
+  <path d="M0 0h12v100H0z" fill="#05B5DE"/>
+  <g font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif" fill="#FFFFFF">
+    <text x="66" y="58" font-size="36" font-weight="700" letter-spacing="2">规范宠物诊疗秩序　守护宠物健康与消费者权益</text>
+    <text x="68" y="85" font-size="15" letter-spacing="3" opacity=".88">"贵阳市宠物诊疗行业自律协会 · 行业自律与诚信经营宣传"</text>
+  </g>
+  <g transform="translate(1052,50)">
+    <circle r="30" fill="#FFFFFF" opacity=".16"/>
+    <circle r="22" fill="none" stroke="#FFFFFF" stroke-width="2" opacity=".85"/>
+    <path d="M-8 0l6 6 11-12" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
