@@ -132,7 +132,7 @@
 │   └── vendor/wangeditor/    富文本编辑器
 ├── uploads/                  上传文件（logo / home / editor / files / avatars / tts）
 ├── .install.lock             安装锁（存在时 install.php 拒绝重复安装）
-└── .workbuddy/               本地开发与测试脚本、记忆日志（部署时可不上传）
+└── 
 ```
 
 ---
@@ -361,7 +361,7 @@ Nginx 未加载伪静态规则，或规则未保存生效；重新粘贴并重�
 - 前台页面模板：先设置 `$pageTitle / $pageDesc / $pageKeywords` 等变量，再 `require includes/header.php`，结尾 `require includes/footer.php`
 - 设置读写：`setting($key)` 读取，`setting_save($key, $value)` 保存
 - 新增前台页面时：把页面加入 `seo_extra_pages()` / `site_url_list()`，在 `nginx.rewrite.conf` 补规则（如需伪静态），并在后台 SEO 页对应标签维护
-- `.workbuddy/` 为本地开发测试脚本与记忆日志，不属于运行时代码，部署时可不上传
+
 
 ---
 
