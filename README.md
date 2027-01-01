@@ -6,7 +6,7 @@
 - 后台入口：`/backend/login.php`（默认账号见「安装部署」）
 - 前台首页：`/`
 - 站点地图：`/sitemap.xml`（XML）、`/sitemap.html`（HTML 版）
-- 当前仓库默认域名示例：`http://dian.ying`，上线时替换为正式域名即可（多处使用相对路径，域名无需写死）
+- 当前仓库默认域名示例：`http://127.0.0.1`，上线时替换为正式域名即可（多处使用相对路径，域名无需写死）
 
 ---
 
@@ -68,7 +68,7 @@
 | 目录权限 | 站点根目录、`includes/config.php`、`uploads/` 可写 |
 | 其他 | 无需 Composer、无需 Node 构建 |
 
-> 说明：`REWRITE_RULE_DIR` 默认指向 Windows 宝塔路径 `D:/BtSoft/nginx/conf/rewrite/站点目录名`，部署到 Linux 服务器时请按「配置说明」修改该常量。
+
 
 ---
 
@@ -208,10 +208,6 @@ php install.php \
 | `ADMIN_PATH` | 后台路径，固定为 `BASE_URL . '/backend'` |
 | `REWRITE_RULE_DIR` | 宝塔伪静态规则目录，前台 `.html` 链接按该目录下 `*.conf` 的 `rewrite` 规则自动反推生成 |
 
-**关于 `REWRITE_RULE_DIR`**：程序会读取该目录下的 `*.conf`，把 Nginx 的 `rewrite` 规则解析成「PHP 地址 → 伪静态地址」映射，用于生成前台链接与 301 跳转；找不到目录或规则时，链接会自动回退为 `.php` 动态地址，不影响访问。
-
-- Windows 宝塔默认：`D:/BtSoft/nginx/conf/rewrite/站点目录名`
-- Linux 宝塔：建议新建目录（如 `/www/server/panel/vhost/rewrite/你的域名/`），把 `nginx.rewrite.conf` 复制进去，并把常量改为该目录路径
 
 ---
 
