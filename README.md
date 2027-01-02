@@ -1,7 +1,10 @@
 # 贵阳市宠物诊疗行业自律协会 · 官方网站
 
-协会门户与后台管理系统，纯 PHP + MySQL 开发，无需 Composer 与框架依赖，上传即可运行。
-前台包含协会概况、通知公告、行业自律、政策法规、会员服务、培训交流、资料下载、入会申请、违规线索反映、站内检索、网站地图等栏目；后台提供文章、栏目、理事会、会员、资料、首页焦点与图片、友情链接、SEO、百度推送、主题配色等管理功能。
+## 项目简介 / Overview
+
+**中文**：贵阳市宠物诊疗行业自律协会官方网站，协会门户与后台管理系统，纯 PHP + MySQL 开发，无需 Composer 与框架依赖，上传即可运行。前台包含协会概况、通知公告、行业自律、政策法规、会员服务、培训交流、资料下载、入会申请、违规线索反映、站内检索、网站地图等栏目；后台提供文章、栏目、理事会、会员、资料、首页焦点与图片、友情链接、SEO、百度推送、主题配色、无障碍浏览与站外链接安全提醒等管理功能。
+
+**English**: The official website of the **Guiyang Pet Diagnosis & Treatment Industry Self-Regulation Association**, a self-contained portal and admin system built with plain PHP + MySQL, requiring no Composer or framework dependencies. The public site covers association profiles, announcements, industry self-regulation, policies and regulations, member services, training, document downloads, membership applications, compliance reporting, site search, and sitemaps. The admin panel manages articles, categories, council and member directories, downloads, homepage banners and images, friend links, SEO, Baidu push, 10 color themes, accessibility tools, and external-link safety warnings.
 
 - 后台入口：`/backend/login.php`（默认账号见「安装部署」）
 - 前台首页：`/`
